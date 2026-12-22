@@ -1,0 +1,1 @@
+Нужно выполнить команду sudo apt edit-sources и закомменировать в файле строчку jammy-security universe, после чего сохранить файл и выполнить sudo apt-get update
